@@ -19,7 +19,7 @@
 ===Horus===
 
 Horus is an Open Source 3D Scanner manager application, made by BQ.
-[[Fichier:https://raw.githubusercontent.com/wiki/bq/horus/images/horus.png|thumbnail|150px|left|Laser 650]]
+[[https://raw.githubusercontent.com/wiki/bq/horus/images/horus.png]]
 
 * [[Horus]]
 
