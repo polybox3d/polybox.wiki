@@ -1,0 +1,35 @@
+=Spec.=
+
+==Hardware==
+===Camera===
+* '''Brand: '''Logitech
+* '''Name : '''c920
+* '''Link : ''' http://www.lesnumeriques.com/webcam/logitech-hd-pro-c920-p14938/test.html
+* '''Resolution : ''' HD 1080p
+
+===Laser===
+
+[[Fichier:Laser-650.jpg|thumbnail|150px|left|Laser 650]]
+
+* '''Nombre : '''2 laser 
+* '''Puissance : '''5mW
+* '''Longueur d'onde : ''' 650nm (Rouge)
+==Software==
+
+===Horus===
+
+* [[Horus]]
+
+===FabScan===
+
+* [[FabScan]]
+
+==Géometrie==
+
+=Usage=
+
+
+
+=Troubleshooting=
+
+Nothing at the moment. It will come for sure...
