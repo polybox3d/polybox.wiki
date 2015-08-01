@@ -4,6 +4,6 @@ Polybox3D Project use a specific M-Code protocol between the control center and 
 
 ==Informations==
 
-* '''Last Page Update: '''
+* '''Last Page Update: ''' 1 August 2015
 * '''Authors: ''' Florian Boudinet
 * '''Document:''' [[Google Doc|https://docs.google.com/spreadsheets/d/13SMza7VJAIBpdLqk3MHDZa-wd3ImNRtj76nYM4WlTEA/edit?usp=sharing]]
