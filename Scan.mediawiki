@@ -18,10 +18,13 @@
 
 ===Horus===
 
-Horus is an Open Source 3D Scanner manager application, made by BQ.
 [[https://raw.githubusercontent.com/wiki/bq/horus/images/horus.png]]
 
-* [[Horus]]
+Horus is an Open Source 3D Scanner manager application, made by BQ.
+
+* Original bq repository : https://github.com/bq/horus
+* Bq website : http://diwo.bq.com/en/horus-released/
+* [[Horus]] for Polybox3D
 
 ===FabScan===
 
