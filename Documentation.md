@@ -10,3 +10,9 @@ Polybox 3D is a multi-fonctions machine tool, innovative with its integrated tou
 * The 3D scanner duplicate meanwhile your creations that are digitalized in a 3D file.
 
 * At least the HD camera with its adjustable light atmosphere gives you the ability to capture and distribute your products
+
+![https://github.com/polybox3d/polybox/wiki/Documentation/CNC](http://img11.hostingpics.net/pics/8034405axisbutton.png)
+
+![https://github.com/polybox3d/polybox/wiki/Documentation/Print](http://img11.hostingpics.net/pics/262807print.png)
+
+![https://github.com/polybox3d/polybox/wiki/Documentation/Scan](http://img11.hostingpics.net/pics/552290scanner3d.png)
