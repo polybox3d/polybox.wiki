@@ -1,4 +1,4 @@
-=Spec.=
+=Specification=
 
 ==Hardware==
 ===Camera===
@@ -9,7 +9,7 @@
 
 ===Laser===
 
-[[Fichier:Laser-650.jpg|thumbnail|150px|left|Laser 650]]
+[[Fichier:http://g02.a.alicdn.com/kf/HTB1DTRHIpXXXXXFXFXXq6xXFXXXi/Livraison-gratuite-rouge-Laser-Line-Module-5-mW-650nm-mise-au-point-r%C3%A9glable-Laser-Head-5.jpg_350x350.jpg|thumbnail|150px|left|Laser 650]]
 
 * '''Nombre : '''2 laser 
 * '''Puissance : '''5mW
