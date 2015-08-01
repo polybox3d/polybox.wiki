@@ -6,4 +6,4 @@ Polybox3D Project use a specific M-Code protocol between the control center and 
 
 * '''Last Page Update: '''
 * '''Authors: ''' Florian Boudinet
-* '''Document:''' http://
+* '''Document:''' https://docs.google.com/spreadsheets/d/13SMza7VJAIBpdLqk3MHDZa-wd3ImNRtj76nYM4WlTEA/edit?usp=sharing
