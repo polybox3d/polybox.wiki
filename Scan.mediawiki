@@ -22,6 +22,8 @@
 
 Horus is an Open Source 3D Scanner manager application, made by BQ.
 
+We forked it and changed it to feet our needs. Horus for Polybox3D use now the [[Polybox3D-MCode]], pre-configured settings and specific motor speed. There are minors changes and all the core is the same since the software and the scanning process are really good and professionnal. 
+
 * Original bq repository : https://github.com/bq/horus
 * Bq website : http://diwo.bq.com/en/horus-released/
 * [[Horus]] for Polybox3D
