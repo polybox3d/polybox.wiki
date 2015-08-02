@@ -1,0 +1,130 @@
+= Installation =
+
+== Pre-requis Packages ==
+
+ sudo apt-get install python-serial python-wxgtk2.8 python-opengl 
+ sudo apt-get install python-pyglet python-numpy python-scipy python-matplotlib 
+ sudo apt-get install python-numpy python-scipy python-matplotlib 
+ sudo apt-get install ipython ipython-notebook python-pandas python-sympy python-nose
+ pip install six
+
+== Get Horus Source ==
+
+Sources are under the GitHub repo of Polybox3D. It's a fork of the original bq/horus project
+
+ '''Polybox3D : '''git clone https://github.com/polybox3d/horus.git
+ '''BQ (original) : '''git clone https://github.com/bq/horus.git
+
+=== Numpy and MatPlotLib ===
+
+Some disto need newer version of Numpy and MatPlotLib.
+
+We need 1.8> or 1.4.x for MPL
+
+
+* '''All package :''' http://www.scipy.org/install.html#individual-packages
+
+* http://www.scipy.org/install.html
+* http://docs.scipy.org/doc/numpy/user/install.html
+* https://launchpad.net/~scipy/+archive/ubuntu/ppa
+
+====Numpy====
+
+* sourceforge.net/projects/numpy/files/NumPy/
+* '''Version : ''' 1.9.2
+
+Step : 
+* Download
+* Extract
+* cd
+* python setup.py build
+* python setup.py install
+* Test : 
+ $ python
+ >>> import numpy as np
+ >>> np.test('full')
+
+ python
+ import numpy
+ print numpy.__version__
+
+====Matplotlib====
+
+* http://sourceforge.net/projects/matplotlib/?source=typ_redirect
+* '''Version : ''' 1.4.3
+
+* Extract
+* cd matplotlib-1.4.3/
+* python setup.py build
+* python setup.py install
+
+ 
+ import matplotlib
+ print matplotlib.__version__
+
+
+
+=== BackPort ===
+
+ '''Currently UNTESTED !'''
+
+* http://blog.easter-eggs.org/index.php/post/2014/04/10/Backporter-un-package-Debian-testing-vers-Debian-stable
+
+
+'''Steps : '''
+
+
+ deb http://ftp.fr.debian.org/debian jessie main
+ deb-src http://ftp.fr.debian.org/debian jessie main
+
+ apt-get update
+ apt-get source python-numpy
+ apt-get build-dep python-numpy
+ cd python-numpy-1.8.1
+ dch -i
+
+ python-numpy (1:1.8.1-1~etalabbpo70+1) unstable; urgency=low
+ * Non-maintainer upload.
+ * Backport to wheezy.
+ -- Felix Defrance <felix.defrance@data.gouv.fr>  Thu, 10 Apr 2014 14:22:32 +0000
+
+ dpkg-buildpackage -tc
+
+
+=Usage=
+
+To start Horus, you need to go to his install directory. Then, start the program thought python on a terminal. Basically : 
+
+ cd ~/horus
+ python src/horus.py
+
+==Documentation==
+* '''BOM and hardware setup : '''http://diwo.bq.com/en/ciclop-released/
+* '''STL : ''' http://diwo.bq.com/wp-content/uploads/2015/01/Ciclop_3D_Scanner.zip
+
+=Horus for Polybox3D=
+
+Horus is designed to use Cyclop hardware (structure, electronics and firmware). To fit our need, we need to change some code inside the software. All changed will be host under the polybox3d/horus fork.
+
+The license is the same as bq/horus, GPLv2, and will be distribute with original credits and author name.
+
+To use our firmware, we must modify ''board.py'' from engine/.
+
+Details : [[HorusForPolybox3D]]
+
+
+=Utils=
+
+==Pattern/mir==
+
+* '''STL : ''' https://github.com/bq/ciclop/blob/master/stl/pattern-holder.stl
+* '''Printer Chessboard : ''' https://github.com/bq/ciclop/blob/master/svg/chessboard-pattern.svg 
+The chessboard need to be print on a white paper. The size is 16.6cm*10.5cm. Becareful when printing the pattern. Don't forget Windows add margin on print. To avoid this, you can imprt the chessboard into a Word file, then print the document with the picture on it. Easy ! ...
+
+=TroubleShooting=
+
+Six missing on matplot lib loading : 
+ ImportError: No module named six
+
+'''Solution : ''' 
+ pip install six
