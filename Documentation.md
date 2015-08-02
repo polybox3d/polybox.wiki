@@ -12,7 +12,7 @@ Polybox 3D is a multi-fonctions machine tool, innovative with its integrated tou
 * At least the HD camera with its adjustable light atmosphere gives you the ability to capture and distribute your products
 
 ![https://github.com/polybox3d/polybox/wiki/Documentation/CNC](http://img11.hostingpics.net/pics/8034405axisbutton.png) <br>
-[More...]
+[More...|https://github.com/polybox3d/polybox/wiki/Scan]
 (https://github.com/polybox3d/polybox/wiki/Documentation/CNC)
 
 
