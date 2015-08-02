@@ -108,9 +108,96 @@ Horus is designed to use Cyclop hardware (structure, electronics and firmware). 
 
 The license is the same as bq/horus, GPLv2, and will be distribute with original credits and author name.
 
-To use our firmware, we must modify ''board.py'' from engine/.
+==Modified Files==
 
-Details : [[HorusForPolybox3D]]
+List of all modified files. Change are mainly for the protocol and geometry.
+
+'''Tree :'''
+ /horus
+    /engine
+    /gui
+    /utils
+  horus.py
+
+===boards.py===
+
+====MCode====
+Change GCode around l:133
+New GCode : 
+https://docs.google.com/spreadsheets/d/13SMza7VJAIBpdLqk3MHDZa-wd3ImNRtj76nYM4WlTEA/edit?usp=sharing
+
+Rigth Laser =  1 = T2
+Left Laser = 0 = T1
+
+{| class="wikitable centre"
+|-
+| style="text-align:center;"  | Horus-FW
+| style="text-align:center;"  | Polybox3D-v0
+| style="text-align:center;"  | Indication
+|- style="height:60px; background-color:#a2f1ff;"
+| style="text-align:left;"  | M17
+| style="text-align:right;" | M624 S1
+| style="text-align:center;" | Enable Motor
+|- style="height:60px; background-color:#a2f1ff;"
+| style="text-align:left;"  | M18
+| style="text-align:right;" | M624 S0
+| style="text-align:center;" | Disable Motor
+|- style="height:60px; background-color:#a2f1ff;"
+| style="text-align:left;"  | G1FXXX
+| style="text-align:right;" | *
+| style="text-align:center;" | Set Speed Motor
+|- style="height:60px; background-color:#a2f1ff;"
+| style="text-align:left;"  | $120=XXX
+| style="text-align:right;" | *
+| style="text-align:center;" | Set Acceleration Motor
+|- style="height:60px; background-color:#a2f1ff;"
+| style="text-align:left;"  | G1Xyyy
+| style="text-align:right;" | M625 P2 S0 Xyy
+| style="text-align:center;" |Move Motor 
+|- style="height:60px; background-color:#ffa2a2;"
+| style="text-align:left;"  | M71T2
+| style="text-align:right;" | M629 P1 S255 (255 is max intensity)
+| style="text-align:center;" | Set Right Laser On
+|- style="height:60px; background-color:#ffa2a2;"
+| style="text-align:left;"  | M71T1
+| style="text-align:right;" | M629 P0 S255 (255 is max intensity)
+| style="text-align:center;" | Set Left Laser On
+|- style="height:60px; background-color:#ffa2a2;"
+| style="text-align:left;"  | M70T2
+| style="text-align:right;" | M629 P1 S0
+| style="text-align:center;" | Set Right Laser Off
+|- style="height:60px; background-color:#ffa2a2;"
+| style="text-align:left;"  | M70T1
+| style="text-align:right;" | M629 P0 S0
+| style="text-align:center;" | Set Left Laser Off
+|- style="height:60px; background-color:#b1ffa2;"
+| style="text-align:left;"  | M50TX
+| style="text-align:right;" | *
+| style="text-align:center;" | Get LDR sensor
+
+|}
+
+ '''Note : ''' turntable need to turn in counter clockwise, so for the GCode, use S1 and not S0 ! 
+====Connection====
+board.py: def connect(self) l:88
+
+We remove the handshake since we don't have it at the moment in the software. What we will do it setup our handshake or simply add the server side in our [[PolySoftware]]
+
+Bad tty connection. I hack by setting ttyPOLY on board.connect() function. Not occurence of ACM0, so we can tell without error that the software discover existing TTY. We need to load default profil on start or hack the discovering. 
+
+===DRAFT===
+* change list board in gui/preference.py:215 : getBaudRate
+* No handshake
+* Rotate webcam Input
+
+
+===Bugs===
+* Freeze whe clicking calibration workbench->laster settings->Left
+'''Cause : ''' Software wait for ACK from the firmware
+
+
+
+
 
 
 =Utils=
