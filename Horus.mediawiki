@@ -152,7 +152,7 @@ Left Laser = 0 = T1
 | style="text-align:center;" | Set Acceleration Motor
 |- style="height:60px; background-color:#a2f1ff;"
 | style="text-align:left;"  | G1Xyyy
-| style="text-align:right;" | M625 P2 S0 Xyy
+| style="text-align:right;" | M201 P2 Xyy
 | style="text-align:center;" |Move Motor 
 |- style="height:60px; background-color:#ffa2a2;"
 | style="text-align:left;"  | M71T2
